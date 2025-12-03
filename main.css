@@ -1,0 +1,70 @@
+*{
+  margin: 0;
+  padding: 0;
+
+}
+.logo{
+    display: flex;
+    height: 150px; width: auto;
+    justify-content: center;
+    background-image: url(https://th.bing.com/th/id/OIP.cmxnUp2bdsG3ohGm-38RDQHaEO?w=161&h=108&c=7&qlt=90&bgcl=b44cd8&r=0&o=6&pid=13.1);
+    background-size:  cover;
+    
+}
+.slogan{
+    background-color: rgb(255, 255, 255);
+    padding-left: 500px;
+    color: blue;
+    justify-content: center;
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+    font-style: oblique; font-size: large;
+}
+.access{
+    display: flex;
+    flex-direction: row;
+    justify-content: space-evenly;
+    color: aliceblue;
+    background-color: black;
+}
+nav.access{
+    display: flex;
+    list-style: none;
+    padding: 5px ;
+}
+nav.access li{
+    display: block;
+    color: #ca4747;
+    text-decoration: underline;
+    transition: all 0.35s ease;
+    cursor: pointer;
+}
+nav.access li:hover{
+    background-color: #06f;
+    color: white !important;
+    transform: translateY(-4px) 
+}
+.real2{
+    display: flex;
+    flex-direction: row;
+    justify-content: space-evenly;
+}
+body{
+    background-color: rgb(152, 186, 236);
+}
+.search-container{
+margin-top: 5px;
+}
+.search-icon{ cursor: pointer;}
+.topic1{
+    margin-top: 50px; margin-left: -300px;
+
+}
+.reach-out{
+    padding-top: 80px;
+}
+.task{
+    font-family: Georgia, 'Times New Roman', Times, serif;
+}
+.image{
+    height: 250px;
+}
